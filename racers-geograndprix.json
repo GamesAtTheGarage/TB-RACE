@@ -11,7 +11,7 @@
       51.17905,
       5.2505
     ],
-    "last_updated": "2026-12-05T22:38:23.605273",
+    "last_updated": "2026-12-13T21:26:48.872985",
     "status": "in_cache",
     "nickname": "P-E Racing",
     "race_number": 1,
@@ -32,7 +32,7 @@
       51.53643,
       5.0946
     ],
-    "last_updated": "2026-12-05T22:38:24.560747",
+    "last_updated": "2026-12-13T21:26:49.848415",
     "status": "in_hands",
     "nickname": "Mettes Racing",
     "race_number": 2,
@@ -53,7 +53,7 @@
       51.20083,
       3.26458
     ],
-    "last_updated": "2026-12-05T22:38:25.443438",
+    "last_updated": "2026-12-13T21:26:50.847263",
     "status": "in_cache",
     "nickname": "AxelFox Racing",
     "race_number": 3,
@@ -66,15 +66,15 @@
     "car": "Black 5",
     "owner": "Penumbra59",
     "reference": "TBBARND",
-    "cache": "GCBX5WW",
+    "cache": "GCB3ZFH",
     "location": "In the hands of ilkeleene.",
-    "km": 1827,
+    "km": 2031,
     "name": "TB RACER - Malcroys Racing - Car: Black #5",
     "coordinates": [
-      51.14448,
-      4.59367
+      50.99905,
+      4.62973
     ],
-    "last_updated": "2026-12-05T22:38:26.663533",
+    "last_updated": "2026-12-13T21:26:51.722283",
     "status": "in_hands",
     "nickname": "Malcroys Racing",
     "race_number": 5,
@@ -95,7 +95,7 @@
       51.095,
       4.90167
     ],
-    "last_updated": "2026-12-05T22:38:28.040259",
+    "last_updated": "2026-12-13T21:26:52.636577",
     "status": "in_cache",
     "nickname": "The Stig",
     "race_number": 6,
@@ -108,15 +108,15 @@
     "car": "Orange 7",
     "owner": "KrisBuytaert",
     "reference": "TBBARN8",
-    "cache": "GC9XT95",
+    "cache": "GCBPDNW",
     "location": "In the hands of seatice.",
-    "km": 7697,
+    "km": 8111,
     "name": "TB RACER - Car: Orange #7",
     "coordinates": [
-      49.91562,
-      18.3608
+      49.16262,
+      16.56902
     ],
-    "last_updated": "2026-12-05T22:38:28.953508",
+    "last_updated": "2026-12-13T21:26:53.635130",
     "status": "in_hands",
     "nickname": "KrisBuytaert Racing",
     "race_number": 7,
@@ -137,7 +137,7 @@
       51.27727,
       4.65507
     ],
-    "last_updated": "2026-12-05T22:38:29.914785",
+    "last_updated": "2026-12-13T21:26:54.632724",
     "status": "in_cache",
     "nickname": "Monster Blaze Racing",
     "race_number": 8,
@@ -158,7 +158,7 @@
       51.5697,
       4.40502
     ],
-    "last_updated": "2026-12-05T22:38:30.891369",
+    "last_updated": "2026-12-13T21:26:55.581081",
     "status": "in_cache",
     "nickname": "Felis Racing",
     "race_number": 9,
@@ -171,15 +171,15 @@
     "car": "Gold 10",
     "owner": "Sef2025",
     "reference": "TBBARN2",
-    "cache": "GCAJJQ7",
+    "cache": "GC839G3",
     "location": "In the hands of Wiesia.K.",
-    "km": 3901,
+    "km": 4334,
     "name": "TB RACER - Golden Racer - Car: Gold #10",
     "coordinates": [
-      53.1154,
-      19.0494
+      50.02438,
+      15.2088
     ],
-    "last_updated": "2026-12-05T22:38:31.993518",
+    "last_updated": "2026-12-13T21:26:56.707683",
     "status": "in_hands",
     "nickname": "Golden Racer",
     "race_number": 10,
@@ -192,15 +192,15 @@
     "car": "Purple 11",
     "owner": "Reyrt",
     "reference": "TBBARN3",
-    "cache": "GCBP57Q",
-    "location": "In 09 Zeven Zussen",
-    "km": 701,
+    "cache": "GCB96GA",
+    "location": "In 3.Het nieuwe soldatenbos",
+    "km": 820,
     "name": "TB RACER - Violet Velocity - Car: Purple #11",
     "coordinates": [
-      51.20333,
-      3.26917
+      51.14038,
+      4.61092
     ],
-    "last_updated": "2026-12-05T22:38:33.394763",
+    "last_updated": "2026-12-13T21:26:57.564153",
     "status": "in_cache",
     "nickname": "Violet Velocity",
     "race_number": 11,
