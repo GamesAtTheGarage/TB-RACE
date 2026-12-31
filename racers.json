@@ -3,15 +3,15 @@
     "car": "Yellow 1",
     "owner": "Penumbra59",
     "reference": "TBB93KK",
-    "cache": "GCC0326",
-    "location": "In the hands of Pe_Bo.",
-    "km": 5429,
+    "cache": "GCC09CF",
+    "location": "In the hands of leguan82.",
+    "km": 6265,
     "name": "TB RACERS TEST CAR 1",
     "coordinates": [
       49.7991,
       13.35875
     ],
-    "last_updated": "2026-12-05T22:40:10.901458",
+    "last_updated": "2026-12-31T12:01:16.684152",
     "status": "in_hands",
     "nickname": "TB RACERS TEST CAR 1",
     "race_number": 1,
@@ -27,10 +27,10 @@
     "km": 13391,
     "name": "TB RACERS TEST CAR 5",
     "coordinates": [
-      57.17153,
-      24.83332
+      48.80113,
+      15.08723
     ],
-    "last_updated": "2026-12-05T22:40:12.061745",
+    "last_updated": "2026-12-31T12:01:17.585207",
     "status": "in_cache",
     "nickname": "TB RACERS TEST CAR 5",
     "race_number": 5,
